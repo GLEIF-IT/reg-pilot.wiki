@@ -33,7 +33,7 @@ Legacy combinations(with no Filer):
 | VERIFIER_REQUESTS             | http://vlei-verifier:7676/request/verify/     | 0.0.1-legacy, 0.0.2, 0.0.3     | The vlei-verifier endpoint where reg-pilot-api sends signed header verification requests.
 | VERIFIER_ADD_ROT              | http://vlei-verifier:7676/root_of_trust/      | 0.0.1-legacy, 0.0.2, 0.0.3     | The vlei-verifier endpoint where reg-pilot-api sends requests to add Root of Trust (RoT). 
 | FILER_REPORTS                 | http://reg-pilot-filer:7878/reports/          | 0.0.2, 0.0.3, 0.1.0            | The reg-pilot-filer endpoint where reg-pilot-api sends requests to upload report/retrieve report status.
-| FILER_ADMIN_UPLOAD_STATUSES   | http://vlei-verifier:7676/root_of_trust/      | 0.0.2, 0.0.3, 0.1.0            | TThe reg-pilot-filer endpoint where reg-pilot-api sends requests to retrieve report upload statuses for the Data Admin.
+| FILER_ADMIN_UPLOAD_STATUSES   | http://vlei-verifier:7676/root_of_trust/      | 0.0.2, 0.0.3, 0.1.0            | The reg-pilot-filer endpoint where reg-pilot-api sends requests to retrieve report upload statuses for the Data Admin.
 | VLEI_VERIFIER                 | http://vlei-verifier:7676/                    | 0.1.0                          | Base URL for the vLEI Verifier service.
 
 ### vlei-verifier setup: 
