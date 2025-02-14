@@ -48,10 +48,9 @@ Legacy combinations(with no Filer):
   
 ### reg-pilot-filer setup:
 
-| ENV Variable                  | Defaults                                      | Versions                       |
-|-------------------------------|-----------------------------------------------|--------------------------------|
-| VLEI_VERIFIER                 | http://vlei-verifier:7676                     | 0.0.1, 0.0.2, 0.1.0            | 
-Base URL for the vLEI Verifier service.
+| ENV Variable                  | Defaults                                      | Versions                       | Description
+|-------------------------------|-----------------------------------------------|--------------------------------|---------------------------|
+| VLEI_VERIFIER                 | http://vlei-verifier:7676                     | 0.0.1, 0.0.2, 0.1.0            | Base URL for the vLEI Verifier service.
 | KERI_BASER_MAP_SIZE           | 104857600                                     | 0.0.1, 0.0.2, 0.1.0            | Sets the maximum size for the LMDB database used by the verifier.
 | FILER_CHUNK_SIZE              | 4194304                                       | 0.0.1, 0.0.2, 0.1.0            | Configures the chunk size for file processing, optimizing memory usage for handling large files.
 
