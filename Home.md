@@ -27,13 +27,13 @@ Legacy combinations(with no Filer):
 
 | ENV Variable                  | Defaults                                      | Versions                       | Description
 |-------------------------------|-----------------------------------------------|--------------------------------|---------------------------|
-| VERIFIER_AUTHORIZATIONS       | http://vlei-verifier:7676/authorizations/     | 0.0.1-legacy, 0.0.2, 0.0.3     | To check whether an AID has a valid and authorized vLEI ECR credential.
-| VERIFIER_PRESENTATIONS        | http://vlei-verifier:7676/presentations/      | 0.0.1-legacy, 0.0.2, 0.0.3     | API endpoint for clients to present credentials to perform cryptographic verification.
-| VERIFIER_REPORTS              | http://vlei-verifier:7676/reports/            | 0.0.1-legacy                   | API endpoint to access verification reports 
-| VERIFIER_REQUESTS             | http://vlei-verifier:7676/request/verify/     | 0.0.1-legacy, 0.0.2, 0.0.3     | API endpoint for initiating verification requests against submitted credentials.
-| VERIFIER_ADD_ROT              | http://vlei-verifier:7676/root_of_trust/      | 0.0.1-legacy, 0.0.2, 0.0.3     | API endpoint for addingroot of trust to the verifier.
-| FILER_REPORTS                 | http://reg-pilot-filer:7878/reports/          | 0.0.2, 0.0.3, 0.1.0            | API endpoint to retrieve reports from the filer service.
-| FILER_ADMIN_UPLOAD_STATUSES   | http://vlei-verifier:7676/root_of_trust/      | 0.0.2, 0.0.3, 0.1.0            |
+| VERIFIER_AUTHORIZATIONS       | http://vlei-verifier:7676/authorizations/     | 0.0.1-legacy, 0.0.2, 0.0.3     | The vlei-verifier endpoint where reg-pilot-api sends credential authorization requests. This is used to check whether an AID has a valid and authorized vLEI credential.
+| VERIFIER_PRESENTATIONS        | http://vlei-verifier:7676/presentations/      | 0.0.1-legacy, 0.0.2, 0.0.3     | The vlei-verifier endpoint where reg-pilot-api sends credential presentation requests. It allows clients to present credentials to perform cryptographic verification.
+| VERIFIER_REPORTS              | http://vlei-verifier:7676/reports/            | 0.0.1-legacy                   | The vlei-verifier endpoint where reg-pilot-api sends requests to upload report/retrieve report status.
+| VERIFIER_REQUESTS             | http://vlei-verifier:7676/request/verify/     | 0.0.1-legacy, 0.0.2, 0.0.3     | The vlei-verifier endpoint where reg-pilot-api sends signed header verification requests.
+| VERIFIER_ADD_ROT              | http://vlei-verifier:7676/root_of_trust/      | 0.0.1-legacy, 0.0.2, 0.0.3     | The vlei-verifier endpoint where reg-pilot-api sends requests to add Root of Trust (RoT). 
+| FILER_REPORTS                 | http://reg-pilot-filer:7878/reports/          | 0.0.2, 0.0.3, 0.1.0            | The reg-pilot-filer endpoint where reg-pilot-api sends requests to upload report/retrieve report status.
+| FILER_ADMIN_UPLOAD_STATUSES   | http://vlei-verifier:7676/root_of_trust/      | 0.0.2, 0.0.3, 0.1.0            | TThe reg-pilot-filer endpoint where reg-pilot-api sends requests to retrieve report upload statuses for the Data Admin.
 | VLEI_VERIFIER                 | http://vlei-verifier:7676/                    | 0.1.0                          | Base URL for the vLEI Verifier service.
 
 ### vlei-verifier setup: 
